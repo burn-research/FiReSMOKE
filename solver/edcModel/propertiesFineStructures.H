@@ -360,7 +360,7 @@
 					yStar[j+1] = YStar_[j].internalField()[i];
 
 				const scalar kappaLocal = 1;
-				// kappaCells[i] = kappaLocal; // YY?
+				kappaCells[i] = kappaLocal;
 			}
 
 			// Correct boundary conditions
