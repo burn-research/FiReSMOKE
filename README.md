@@ -7,15 +7,11 @@ Each branch of fireSMOKE requires one of the following OpenFOAM versions, respec
 
 Docker installation provides a self-contained environment for OpenFOAM-12, OpenFOAM-10, OpenFOAM-7 with a pre-compiled version of FiReSMOKE.
 
-If you use fireSMOKE for your publications, we kindly ask you to cite the following two papers:
+If you use fireSMOKE for your publications, we kindly ask you to cite the following paper:
 
-> Parente, A., Malik, R.M., Contino, F., Cuoci, A., Dally, B., 
-> Extension of the Eddy Dissipation Concept for turbulence/chemistry interactions to MILD combustion
-> (2016) Fuel, 163, pp. 98-111, DOI: 10.1016/j.fuel.2015.09.020
-
-> Cuoci, A., Frassoldati, A., Faravelli, T., Ranzi, E., 
-> OpenSMOKE++: An object-oriented framework for the numerical modeling of reactive systems with detailed kinetic mechanisms 
-> (2015) Computer Physics Communications, 192, pp. 237-264, DOI: 10.1016/j.cpc.2015.02.014
+> Amaduzzi, R., Péquin, A., Yalçinkaya, Y., Cuoci, A., Parente, A.,
+> FiReSMOKE: An OpenFOAM-based collection of finite-rate chemistry solvers for turbulent combustion systems
+> (2026) Computer Physics Communications, 326, pp. 110-183, DOI:10.1016/j.cpc.2026.110183
 
 If you use the SPARC plugin for your publications, we kindly ask you to cite the following two papers:
 
